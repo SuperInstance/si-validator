@@ -1,0 +1,7 @@
+[capability]
+name = "si-validator"
+category = "tool"
+provides = ["validation", "health-checks", "fleet-reports", "conservation-budgets"]
+version = "0.1.0"
+description = "Fleet-wide validation and health checking for SuperInstance repos"
+conservation_law = true
